@@ -30,7 +30,7 @@ This repository contains coursework and practical exercises for Automated Softwa
 
 ## Running Tests
 
-Run tests using:
+Run test using:
 
 ```bash
 py -m pytest -v
